@@ -1,0 +1,14 @@
+/Users/merykarenovna/KT1_algorithms/KT1_algorithms/bin/Debug/net10.0/KT1_algorithms
+/Users/merykarenovna/KT1_algorithms/KT1_algorithms/bin/Debug/net10.0/KT1_algorithms.deps.json
+/Users/merykarenovna/KT1_algorithms/KT1_algorithms/bin/Debug/net10.0/KT1_algorithms.runtimeconfig.json
+/Users/merykarenovna/KT1_algorithms/KT1_algorithms/bin/Debug/net10.0/KT1_algorithms.dll
+/Users/merykarenovna/KT1_algorithms/KT1_algorithms/bin/Debug/net10.0/KT1_algorithms.pdb
+/Users/merykarenovna/KT1_algorithms/KT1_algorithms/obj/Debug/net10.0/KT1_algorithms.GeneratedMSBuildEditorConfig.editorconfig
+/Users/merykarenovna/KT1_algorithms/KT1_algorithms/obj/Debug/net10.0/KT1_algorithms.AssemblyInfoInputs.cache
+/Users/merykarenovna/KT1_algorithms/KT1_algorithms/obj/Debug/net10.0/KT1_algorithms.AssemblyInfo.cs
+/Users/merykarenovna/KT1_algorithms/KT1_algorithms/obj/Debug/net10.0/KT1_algorithms.csproj.CoreCompileInputs.cache
+/Users/merykarenovna/KT1_algorithms/KT1_algorithms/obj/Debug/net10.0/KT1_algorithms.dll
+/Users/merykarenovna/KT1_algorithms/KT1_algorithms/obj/Debug/net10.0/refint/KT1_algorithms.dll
+/Users/merykarenovna/KT1_algorithms/KT1_algorithms/obj/Debug/net10.0/KT1_algorithms.pdb
+/Users/merykarenovna/KT1_algorithms/KT1_algorithms/obj/Debug/net10.0/KT1_algorithms.genruntimeconfig.cache
+/Users/merykarenovna/KT1_algorithms/KT1_algorithms/obj/Debug/net10.0/ref/KT1_algorithms.dll
